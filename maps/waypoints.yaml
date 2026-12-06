@@ -1,0 +1,8 @@
+# Delivery points (example - replace with your own)
+# x, y : position on the map (metres)
+# z, w : direction the robot faces on arrival
+# Get each value with: rostopic echo -n1 /amcl_pose
+
+"Room A":  {x: 1.0,  y: 0.0, z: -0.70, w: 0.71}
+"Room B":  {x: 5.0,  y: 0.0, z: -0.70, w: 0.71}
+"Room C":  {x: 10.0, y: 0.0, z: 0.70,  w: 0.71}
