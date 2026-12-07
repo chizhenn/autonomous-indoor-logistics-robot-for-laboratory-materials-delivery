@@ -4,6 +4,12 @@ Final-year project (Academic Project), Faculty of Computer Science and Informati
 
 A ROS-based delivery robot (Jupiter2) that carries laboratory materials between rooms along the department corridor. Staff send a delivery from a web dashboard; the robot navigates autonomously, slows down near people using YOLO11 and fuzzy logic, and announces its arrival.
 
+<p align="center">
+  <img src="jupiter2_robot.png" alt="Jupiter2 robot" height="380">
+  &nbsp;&nbsp;
+  <img src="web_dashboard.png" alt="Web dashboard" height="380">
+</p>
+
 ## Features
 
 - **SLAM navigation:** GMapping map, AMCL localisation, A* global path and DWA local planner (move_base)
@@ -44,6 +50,7 @@ fyp_cz/
 │   └── extract_landmarks.py
 ├── web/delivery.html, icon.png
 ├── maps/waypoints.yaml       (example)
+├── jupiter2_robot.png, web_dashboard.png
 ├── rosgraph.png
 ├── package.xml
 └── CMakeLists.txt
